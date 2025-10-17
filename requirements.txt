@@ -1,0 +1,6 @@
+pandas==1.5.3
+mysql-connector-python==8.0.34
+
+# Notes:
+# - pandas: useful for larger transformations (not strictly required here but common)
+# - mysql-connector-python: official MySQL driver used for loading data
